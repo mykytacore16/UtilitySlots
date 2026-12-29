@@ -29,8 +29,6 @@ namespace UtilitySlots
 		/// <summary>Window art. NichePanel is a 9-slice: 16px sides and bottom, the top slice is the whole title bar.</summary>
 		public const string PanelTexturePath = "UtilitySlots/Assets/NichePanel";
 		public const string PanelGemTexturePath = "UtilitySlots/Assets/NichePanel_Gem";
-		public const string SlotTexturePath = "UtilitySlots/Assets/NicheSlot";
-		public const string SlotEmptyTexturePath = "UtilitySlots/Assets/NicheSlot_Empty";
 		public const string SlotOutlineTexturePath = "UtilitySlots/Assets/NicheSlot_Outline";
 
 		public static readonly Color Gold = new Color(255, 231, 69);
@@ -67,9 +65,6 @@ namespace UtilitySlots
 			panelTexture = ModContent.Request<Texture2D>(PanelTexturePath);
 			panelGemTexture = ModContent.Request<Texture2D>(PanelGemTexturePath);
 			slotOutlineTexture = ModContent.Request<Texture2D>(SlotOutlineTexturePath);
-			// Used by NicheSlot through tModLoader; requested here so they are loaded before the first draw.
-			ModContent.Request<Texture2D>(SlotTexturePath);
-			ModContent.Request<Texture2D>(SlotEmptyTexturePath);
 			On_Main.DrawLoadoutButtons += DrawLoadoutButtonsHook;
 		}
 

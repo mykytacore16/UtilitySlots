@@ -24,7 +24,6 @@ namespace UtilitySlots
 
 		public override Vector2? CustomLocation => NicheUI.SlotPosition(index);
 
-		public override string FunctionalBackgroundTexture => FunctionalItem.IsAir ? NicheUI.SlotEmptyTexturePath : NicheUI.SlotTexturePath;
 
 		public override bool DrawVanitySlot => false;
 		public override bool DrawDyeSlot => false;
