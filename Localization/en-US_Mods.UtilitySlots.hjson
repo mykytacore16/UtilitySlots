@@ -1,0 +1,56 @@
+UI: {
+	ButtonOpen: Niche slots: open
+	ButtonClose: Niche slots: close
+	PanelTitle: Niche slots
+	EmptySlot: Niche slot: utility accessories only, shared by all loadouts
+	DragHint: Drag to move the panel. Right click: back to the default spot
+}
+
+Tooltip.Allowed: Niche item: can go into a niche slot (prefix and defense do not work there)
+
+Configs: {
+	HandFlameStrength: {
+		Tooltip: ""
+
+		Strong: {
+			Label: Strong
+			Tooltip: ""
+		}
+
+		Weak: {
+			Label: Weak
+			Tooltip: ""
+		}
+	}
+
+	UtilitySlotsConfig: {
+		DisplayName: Utility Slots
+
+		ItemRules: {
+			Label: Item rules
+			Tooltip:
+				'''
+				Allow or forbid specific accessories in the niche slots.
+				Add an item and turn it on to allow it, off to forbid it.
+				Modded accessories are forbidden unless they are allowed here. Works for vanilla items too.
+				'''
+		}
+
+		ShowTooltip: {
+			Label: Show "Niche item" line in tooltips
+			Tooltip: Adds a line to the tooltip of accessories that can go into a niche slot.
+		}
+
+		HandFlame: {
+			Label: Fire on the hand
+			Tooltip: How strong the fire of the Alchemist's Ring burns on the character. The strong fire weakens while health is below 50%. To hide it, click the eye on the ring's slot.
+		}
+	}
+}
+
+Items: {
+	AlchemistsRing: {
+		DisplayName: Alchemist's Ring
+		Tooltip: Buffs from potions and flasks last 3 times longer
+	}
+}

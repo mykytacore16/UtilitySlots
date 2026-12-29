@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.tmod
+!ready/UtilitySlots.tmod
+# local drafts and sprites of Terraria, not part of the mod
+AccessoryReview/

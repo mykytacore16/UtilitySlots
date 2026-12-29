@@ -1,0 +1,11 @@
+Adds a 4th button next to the loadout buttons. It opens 10 extra "niche" accessory slots that work together with any loadout.
+Only niche utility accessories fit there (swimming, breathing, building, fishing, info and similar). Combat, movement, flight and popular accessories are not allowed.
+Prefixes (reforges) and defense of items in these slots do nothing: only the accessory's own effect works.
+Modded accessories are not allowed by default; allow them one by one in the mod config.
+New accessory: Alchemist's Ring. Buffs from potions and flasks last 3 times longer. A soul burns on your hand and lights a small circle around you.
+
+Добавляет 4-ю кнопку рядом с кнопками снаряжения. Она открывает 10 дополнительных «нишевых» слотов для аксессуаров, которые работают вместе с любым снаряжением.
+Туда помещаются только нишевые аксессуары (плавание, дыхание, строительство, рыбалка, инфо и подобное). Боевые, для передвижения, полёта и популярные аксессуары нельзя.
+Модификаторы (перековка) и защита предметов в этих слотах не действуют: работает только собственный эффект аксессуара.
+Аксессуары из модов по умолчанию запрещены; разрешайте их по одному в настройках мода.
+Новый аксессуар: Кольцо алхимика. Баффы от зелий и флаконов длятся в 3 раза дольше. На руке горит душа и немного освещает место вокруг вас.

@@ -1,0 +1,5 @@
+displayName = Utility Slots
+author = personal
+version = 1.0
+side = Both
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, .git\*, .gitignore, .gitattributes, ready\*, docs\*, *.bat, *.ps1, *.md, AccessoryReview\*
